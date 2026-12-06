@@ -1,0 +1,2215 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Top bar */
+.top-bar {
+    background: #195442;
+    color: white;
+    padding: 24px 0;
+    font-size: 18px;
+}
+
+.top-bar i,
+.school-footer i {
+    color: #ffc107;
+    margin-right: 8px;
+}
+
+/* School Header */
+.school-header {
+    background: #fcf7f3;
+
+}
+
+.school-logo {
+    width: 165px;
+    max-width: 100%;
+}
+
+.admission-logo {
+    width: 175px;
+    max-width: 100%;
+}
+
+.school-title h1 {
+    color: #195442;
+    font-size: clamp(25px, 3.5vw, 55px);
+    font-weight: 900;
+    white-space: nowrap;
+}
+
+.school-title h5 {
+    font-size: 17px;
+}
+
+.school-title p {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+/* Navigation */
+.school-navbar {
+    background: #195442 !important;
+    padding: 10px 0;
+}
+
+.school-navbar .nav-link {
+    color: rgb(234, 226, 226) !important;
+    font-size: 18px;
+}
+
+.school-navbar .nav-link:hover {
+    color: #ffc107 !important;
+}
+
+.dropdown-menu {
+    border-top: 3px solid #ffc107;
+    border-radius: 0;
+}
+
+.dropdown-item:hover {
+    background: #195442;
+    color: white;
+}
+
+/* Footer */
+.school-footer {
+    background: #195442;
+    color: white;
+    padding: 35px 0 45px;
+}
+
+.school-footer h5 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    position: relative;
+}
+
+.school-footer h5::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 195px;
+    height: 2px;
+    background: #ffc107;
+}
+
+.school-footer p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.school-footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.school-footer ul li {
+    margin-bottom: 10px;
+}
+
+.school-footer ul li a,
+.school-footer p a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.school-footer a:hover {
+    color: #ffc107;
+}
+
+.social-links {
+    margin-top: 40px;
+}
+
+.social-links a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    margin-right: 5px;
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.social-links a:nth-child(1) { background: #4267B2; }
+.social-links a:nth-child(2) { background: #E1306C; }
+.social-links a:nth-child(3) { background: #25D366; }
+.social-links a:nth-child(4) { background: #ff0000; }
+
+/* Floating buttons */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    left: 40px;
+    background: #25D366;
+    color: white;
+    width: 62px;
+    height: 62px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    z-index: 999;
+    text-decoration: none;
+}
+
+.call-float,
+.top-float {
+    position: fixed;
+    right: 15px;
+    width: 55px;
+    height: 55px;
+    background: #ff9900;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    z-index: 999;
+    text-decoration: none;
+}
+
+.call-float { bottom: 75px; }
+.top-float { bottom: 12px; cursor: pointer; }
+
+@media(max-width: 991px) {
+    .top-bar {
+        text-align: center;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .school-logo {
+        width: 120px;
+        margin-bottom: 15px;
+    }
+
+    .admission-logo {
+        width: 110px;
+        margin-top: 15px;
+    }
+
+    .school-title h1 {
+        white-space: normal;
+        font-size: 30px;
+    }
+
+    .school-title p,
+    .school-title h5 {
+        font-size: 13px;
+    }
+
+    .school-navbar .nav-link {
+        border-bottom: 1px solid #ffffff25;
+    }
+}
+
+@media(max-width: 576px) {
+    .school-title h1 {
+        font-size: 25px;
+    }
+
+    .whatsapp-float {
+        left: 15px;
+        width: 52px;
+        height: 52px;
+        font-size: 32px;
+    }
+}
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .main-navbar {
+            background-color: #185542;
+            padding: 0;
+        }
+
+        .main-navbar .navbar-nav {
+            width: 100%;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .main-navbar .nav-link {
+            color: white !important;
+            font-size: 20px;
+            font-weight: 400;
+            padding: 14px 16px !important;
+            white-space: nowrap;
+        }
+
+        .main-navbar .nav-link:hover {
+            color: #f5d76e !important;
+        }
+
+        .main-navbar .dropdown-menu {
+            background-color: #185542;
+            border: none;
+            border-radius: 0;
+            margin-top: 0;
+            min-width: 200px;
+        }
+
+        .main-navbar .dropdown-item {
+            color: white;
+            padding: 10px 18px;
+            font-size: 16px;
+        }
+
+        .main-navbar .dropdown-item:hover {
+            background-color: #26745c;
+            color: #f5d76e;
+        }
+
+        @media(max-width: 991px) {
+            .main-navbar .navbar-nav {
+                align-items: stretch;
+            }
+
+            .main-navbar .nav-link {
+                padding: 10px 15px !important;
+                font-size: 17px;
+            }
+        }
+    
+/* School Slider */
+
+.school-slider {
+    width: 100%;
+    margin: 7px auto;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.school-slider .carousel-item img {
+    width: 100%;
+    height: 735px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Slider Arrows */
+
+.school-slider .carousel-control-prev,
+.school-slider .carousel-control-next {
+    width: 5%;
+}
+
+.school-slider .carousel-control-prev-icon,
+.school-slider .carousel-control-next-icon {
+    width: 35px;
+    height: 35px;
+}
+
+/* Indicators */
+
+.school-slider .carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .school-slider .carousel-item img {
+        height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .school-slider .carousel-item img {
+        height: 220px;
+    }
+}
+
+/* Welcome Section */
+
+.welcome-section {
+    background: #fcf7f4;
+    padding: 10px 0 40px;
+    width: 100%;
+}
+
+/* Heading */
+
+.welcome-heading {
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.welcome-heading h2 {
+    display: inline-block;
+    color: #185542;
+    font-size: 22px;
+    font-weight: 400;
+    border-bottom: 2px solid #ffc107;
+    padding: 0 15px 5px;
+    margin: 0;
+}
+
+/* Profile Card */
+
+.profile-card {
+    background: #f7f7f7;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    padding: 8px;
+    text-align: center;
+    height: 100%;
+    min-height: 730px;
+}
+
+.profile-img {
+    width: 100%;
+    height: 332px;
+    object-fit: cover;
+    border-radius: 7px;
+    margin-bottom: 12px;
+}
+
+.profile-card h5 {
+    font-size: 15px;
+    font-weight: bold;
+    color: #111;
+    margin-bottom: 2px;
+}
+
+.profile-card p {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 17px;
+}
+
+/* Read More Button */
+
+.read-btn {
+    display: inline-block;
+    background: #ffc107;
+    color: #222;
+    text-decoration: none;
+    padding: 8px 28px;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.read-btn:hover {
+    background: #e0a800;
+    color: white;
+}
+
+/* Notice Board */
+
+.notice-card {
+    background: #f7f7f7;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    padding: 8px;
+    min-height: 730px;
+}
+
+.notice-title {
+    text-align: center;
+    color: red;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0 0 13px;
+}
+
+/* Notice Item */
+
+.notice-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #d5d5d5;
+    padding: 11px 8px;
+    font-size: 13px;
+}
+
+.notice-item a {
+    color: #172b42;
+    text-decoration: none;
+}
+
+.notice-item a:hover {
+    color: red;
+}
+
+.notice-icon {
+    font-weight: bold;
+    color: black;
+}
+
+/* Poster */
+
+.poster-box {
+    border: 1px solid #d5d5d5;
+    padding: 15px;
+    text-align: center;
+}
+
+.admission-poster {
+    width: 100%;
+    height: 595px;
+    object-fit: fill;
+    display: block;
+}
+
+/* Responsive Design */
+
+@media (max-width: 991px) {
+
+    .profile-card,
+    .notice-card {
+        min-height: auto;
+    }
+
+    .profile-img {
+        height: 280px;
+    }
+
+    .admission-poster {
+        height: 500px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .welcome-heading h2 {
+        font-size: 18px;
+    }
+
+    .profile-img {
+        height: 250px;
+    }
+
+    .admission-poster {
+        height: auto;
+        max-height: 600px;
+        object-fit: contain;
+    }
+
+    .profile-card,
+    .notice-card {
+        margin-bottom: 10px;
+    }
+}
+
+/* About Section */
+
+.about-section {
+    width: 100%;
+    background-color: #fcf7f4;
+    padding: 20px 0 40px;
+}
+
+/* Heading */
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.about-heading h2 {
+    display: inline-block;
+    color: #185542;
+    font-size: 23px;
+    font-weight: 400;
+    padding: 0 10px 5px;
+    border-bottom: 2px solid #ffc107;
+}
+
+/* About Image */
+
+.about-image {
+    width: 100%;
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    display: block;
+}
+
+/* About Content */
+
+.about-content {
+    padding: 0 20px 0 15px;
+}
+
+.about-content h3 {
+    color: #185542;
+    font-size: 23px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #111;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* Read More Button */
+
+.about-btn {
+    display: inline-block;
+    background-color: #ffc107;
+    color: #222;
+    text-decoration: none;
+    padding: 8px 30px;
+    font-size: 14px;
+    border-radius: 4px;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background-color: #185542;
+    color: white;
+}
+
+/* Responsive Design */
+
+@media(max-width: 768px) {
+
+    .about-section {
+        padding: 20px 0;
+    }
+
+    .about-heading {
+        margin-bottom: 20px;
+    }
+
+    .about-image img {
+        height: 300px;
+        margin-bottom: 20px;
+    }
+
+    .about-content {
+        padding: 10px 5px;
+    }
+
+    .about-content h3 {
+        font-size: 21px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+    }
+}
+
+@media(max-width: 480px) {
+
+    .about-image img {
+        height: 240px;
+    }
+
+    .about-heading h2 {
+        font-size: 20px;
+    }
+}
+
+/* ================= SCHOOL FACILITIES ================= */
+
+.facilities-section {
+    width: 100%;
+    background-color: #fcf7f4;
+    padding: 30px 0 10px;
+}
+
+/* Common Heading */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    display: inline-block;
+    color: #185542;
+    font-size: 23px;
+    font-weight: 400;
+    padding: 0 15px 5px;
+    border-bottom: 2px solid #ffc107;
+}
+
+/* Description */
+
+.facilities-description {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.facilities-description p {
+    font-size: 14px;
+    color: #111;
+    line-height: 1.6;
+}
+
+/* Facility Card */
+
+.facility-card {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    padding: 9px;
+    text-align: center;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.facility-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.facility-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.facility-card h3 {
+    font-size: 22px;
+    color: #000;
+    font-weight: bold;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.facility-card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+
+/* ================= PHOTO GALLERY ================= */
+
+.gallery-section {
+    width: 100%;
+    background-color: #fcf7f4;
+    padding: 10px 0 35px;
+}
+
+.gallery-heading {
+    margin-bottom: 48px;
+}
+
+/* Gallery Image */
+
+.gallery-item {
+    width: 100%;
+    text-align: center;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.gallery-item p {
+    font-size: 12px;
+    font-style: italic;
+    color: #555;
+    margin-top: 5px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width: 991px) {
+
+    .facility-card img {
+        height: 180px;
+    }
+
+    .facility-card h3 {
+        font-size: 19px;
+    }
+
+    .gallery-item img {
+        height: 190px;
+    }
+}
+
+@media(max-width: 576px) {
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    .facilities-description p {
+        font-size: 13px;
+    }
+
+    .facility-card {
+        padding: 7px;
+    }
+
+    .facility-card img {
+        height: 130px;
+    }
+
+    .facility-card h3 {
+        font-size: 17px;
+        margin-top: 10px;
+    }
+
+    .facility-card p {
+        font-size: 12px;
+    }
+
+    .gallery-heading {
+        margin-bottom: 25px;
+    }
+
+    .gallery-item img {
+        height: 130px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fbf5f1;
+    color: #111;
+}
+
+/* About Banner */
+.about-banner {
+    height: 155px;
+    background: url('../images/school-banner.jpg') center center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.78);
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.banner-content h1 {
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.banner-content p {
+    font-size: 13px;
+}
+
+.banner-content a {
+    color: white;
+    text-decoration: none;
+}
+
+.banner-content a:last-child {
+    color: #536dff;
+}
+
+/* About Section */
+.about-section {
+    padding: 8px 15px 40px;
+}
+
+.about-container {
+    max-width: 1110px;
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    padding: 16px;
+}
+
+.about-row {
+    margin-bottom: 32px;
+}
+
+.second-row {
+    margin-top: 0;
+}
+
+.school-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-content {
+    padding: 0 16px;
+}
+
+.about-content h2 {
+    font-size: 23px;
+    color: #07524f;
+    margin-bottom: 13px;
+    font-weight: 400;
+}
+
+.about-content h3 {
+    font-size: 16px;
+    color: #07524f;
+    margin: 0 0 15px;
+    font-weight: 400;
+}
+
+.about-content p {
+    font-size: 13px;
+    line-height: 1.52;
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+/* WhatsApp */
+.whatsapp-btn {
+    position: fixed;
+    left: 17px;
+    bottom: 17px;
+    width: 41px;
+    height: 41px;
+    background: #20c45a;
+    color: white;
+    font-size: 30px;
+    border-radius: 9px;
+    text-align: center;
+    z-index: 1000;
+}
+
+/* Floating Buttons */
+.floating-buttons {
+    position: fixed;
+    right: 8px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 1000;
+}
+
+.floating-buttons a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #ff9900;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .about-banner {
+        height: 135px;
+    }
+
+    .banner-content h1 {
+        font-size: 32px;
+    }
+
+    .about-container {
+        padding: 12px;
+    }
+
+    .school-image img {
+        height: auto;
+        max-height: 350px;
+        margin-bottom: 20px;
+    }
+
+    .about-content {
+        padding: 0 5px;
+    }
+
+    .about-content h2 {
+        font-size: 21px;
+    }
+
+    .about-row {
+        margin-bottom: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .banner-content h1 {
+        font-size: 28px;
+    }
+
+    .about-content p {
+        font-size: 13px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fbf5f1;
+    color: #111;
+}
+
+/* Banner */
+.message-banner {
+    height: 155px;
+    background: url('../images/school-banner.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.78);
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.banner-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.banner-content p {
+    font-size: 13px;
+}
+
+.banner-content a {
+    color: white;
+    text-decoration: none;
+}
+
+.banner-content a:last-child {
+    color: #536dff;
+}
+
+/* Messages Section */
+.messages-section {
+    padding: 8px 15px 40px;
+}
+
+.message-container {
+    max-width: 1125px;
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    padding: 8px 20px 25px;
+}
+
+.message-row {
+    margin-bottom: 16px;
+}
+
+.message-image {
+    padding: 0 35px;
+}
+
+.message-image img {
+    width: 100%;
+    height: 405px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.message-content {
+    padding: 5px 20px;
+}
+
+.message-content h2 {
+    font-size: 22px;
+    font-weight: 400;
+    color: #111;
+    margin-bottom: 14px;
+}
+
+.message-content p {
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+.signature {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.second-message {
+    margin-top: 16px;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+    position: fixed;
+    left: 22px;
+    bottom: 17px;
+    width: 41px;
+    height: 41px;
+    background: #20c45a;
+    color: white;
+    font-size: 30px;
+    border-radius: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    z-index: 1000;
+}
+
+/* Floating Buttons */
+.floating-buttons {
+    position: fixed;
+    right: 8px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 1000;
+}
+
+.floating-buttons a {
+    width: 38px;
+    height: 38px;
+    background: #ff9900;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* Responsive Design */
+@media(max-width: 768px) {
+
+    .message-banner {
+        height: 135px;
+    }
+
+    .banner-content h1 {
+        font-size: 32px;
+    }
+
+    .message-container {
+        padding: 15px;
+    }
+
+    .message-image {
+        padding: 0;
+    }
+
+    .message-image img {
+        height: auto;
+        max-height: 400px;
+        margin-bottom: 20px;
+    }
+
+    .message-content {
+        padding: 5px;
+    }
+
+    .message-content h2 {
+        font-size: 21px;
+    }
+
+    .message-row {
+        margin-bottom: 30px;
+    }
+}
+
+@media(max-width: 480px) {
+
+    .banner-content h1 {
+        font-size: 28px;
+    }
+
+    .message-content p {
+        font-size: 13px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fbf5f1;
+    color: #111;
+}
+
+/* Banner */
+.facilities-banner {
+    height: 155px;
+    background: url('../images/school-banner.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.78);
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.banner-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.banner-content p {
+    font-size: 13px;
+}
+
+.banner-content a {
+    color: white;
+    text-decoration: none;
+}
+
+.banner-content a:last-child {
+    color: #536dff;
+}
+
+/* Facilities Section */
+.facilities-section {
+    padding: 35px 0 50px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 22px;
+    color: #07524f;
+    font-weight: 400;
+}
+
+.heading-line {
+    width: 185px;
+    height: 2px;
+    background: #ffbb00;
+    margin: 5px auto 17px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    line-height: 1.6;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Facility Cards */
+.facility-card {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 9px;
+    height: 100%;
+    min-height: 450px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.facility-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+}
+
+.facility-card img {
+    width: 100%;
+    height: 182px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.card-content {
+    padding: 16px 0;
+}
+
+.card-content h3 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #111;
+}
+
+.card-content p {
+    font-size: 13px;
+    line-height: 1.55;
+    color: #777;
+    margin-bottom: 0;
+}
+
+/* WhatsApp */
+.whatsapp-btn {
+    position: fixed;
+    left: 22px;
+    bottom: 17px;
+    width: 41px;
+    height: 41px;
+    background: #20c45a;
+    color: white;
+    font-size: 30px;
+    border-radius: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    z-index: 1000;
+}
+
+/* Floating Buttons */
+.floating-buttons {
+    position: fixed;
+    right: 8px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 1000;
+}
+
+.floating-buttons a {
+    width: 38px;
+    height: 38px;
+    background: #ff9900;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+
+    .facilities-banner {
+        height: 135px;
+    }
+
+    .banner-content h1 {
+        font-size: 32px;
+    }
+
+    .facilities-section {
+        padding: 25px 10px;
+    }
+
+    .section-heading p {
+        padding: 0 10px;
+    }
+
+    .facility-card {
+        min-height: 380px;
+    }
+
+    .facility-card img {
+        height: 170px;
+    }
+
+}
+
+@media(max-width: 480px) {
+
+    .banner-content h1 {
+        font-size: 28px;
+    }
+
+    .facility-card {
+        min-height: 350px;
+    }
+
+    .card-content h3 {
+        font-size: 19px;
+    }
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fbf5f1;
+    color: #111;
+}
+
+/* Navbar */
+.custom-navbar {
+    background: #155844;
+    padding: 0 15px;
+}
+
+.custom-navbar .nav-link {
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 14px !important;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: #ff9900;
+}
+
+.dropdown-menu {
+    border-radius: 5px;
+    border: none;
+}
+
+.dropdown-item {
+    font-size: 13px;
+    padding: 9px 15px;
+}
+
+.dropdown-item:hover {
+    background: #155844;
+    color: white;
+}
+
+/* Banner */
+.admission-banner {
+    height: 160px;
+    background: url('../images/school-banner.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.78);
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.banner-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.banner-content p {
+    font-size: 13px;
+}
+
+.banner-content a {
+    color: white;
+    text-decoration: none;
+}
+
+.banner-content a:last-child {
+    color: #536dff;
+}
+
+/* Admission Section */
+.admission-section {
+    padding: 8px 15px 40px;
+}
+
+.admission-container {
+    max-width: 1125px;
+    min-height: 550px;
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    padding: 17px;
+}
+
+/* School Image */
+.admission-image {
+    border: 7px solid darkred;
+    border-radius: 9px;
+    overflow: hidden;
+    width: 100%;
+}
+
+.admission-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Admission Content */
+.admission-content {
+    padding: 30px 0 15px 15px;
+}
+
+.admission-content ol {
+    padding-left: 18px;
+    margin-bottom: 0;
+}
+
+.admission-content li {
+    font-size: 13px;
+    line-height: 1.55;
+    text-align: left;
+    padding-left: 2px;
+}
+
+/* WhatsApp */
+.whatsapp-btn {
+    position: fixed;
+    left: 22px;
+    bottom: 17px;
+    width: 42px;
+    height: 42px;
+    background: #20c45a;
+    color: white;
+    font-size: 30px;
+    border-radius: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    z-index: 1000;
+}
+
+/* Floating Buttons */
+.floating-buttons {
+    position: fixed;
+    right: 8px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 1000;
+}
+
+.floating-buttons a {
+    width: 38px;
+    height: 38px;
+    background: #ff9900;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media(max-width: 991px) {
+
+    .custom-navbar .nav-link {
+        padding: 9px 10px !important;
+    }
+
+    .admission-image img {
+        height: 300px;
+    }
+}
+
+@media(max-width: 768px) {
+
+    .admission-banner {
+        height: 140px;
+    }
+
+    .banner-content h1 {
+        font-size: 32px;
+    }
+
+    .admission-container {
+        padding: 12px;
+    }
+
+    .admission-image img {
+        height: auto;
+        max-height: 350px;
+    }
+
+    .admission-content {
+        padding: 20px 5px;
+    }
+}
+
+@media(max-width: 480px) {
+
+    .banner-content h1 {
+        font-size: 27px;
+    }
+
+    .custom-navbar {
+        padding: 8px 12px;
+    }
+
+    .admission-content li {
+        font-size: 13px;
+    }
+}
+.admission-image{
+    height: fit-content;
+    width: 100%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fbf5f1;
+    color: #111;
+}
+
+/* Topper Banner */
+.topper-banner {
+    height: 160px;
+    background: url('../images/school-banner.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.78);
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.banner-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.banner-content p {
+    font-size: 13px;
+}
+
+.banner-content a {
+    color: white;
+    text-decoration: none;
+}
+
+.banner-content a:last-child {
+    color: #536dff;
+}
+
+/* Topper Section */
+.topper-section {
+    padding: 8px 15px 40px;
+}
+
+.topper-container {
+    max-width: 1125px;
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    padding: 8px;
+}
+
+/* Student Card */
+.topper-card {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.topper-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.topper-card h3 {
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.5;
+    color: #111;
+    margin-bottom: 5px;
+}
+
+/* Hover Effect */
+.topper-card img {
+    transition: transform 0.3s ease;
+}
+
+.topper-card:hover img {
+    transform: scale(1.02);
+}
+
+/* WhatsApp */
+.whatsapp-btn {
+    position: fixed;
+    left: 25px;
+    bottom: 17px;
+    width: 42px;
+    height: 42px;
+    background: #20c45a;
+    color: white;
+    font-size: 30px;
+    border-radius: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    z-index: 1000;
+}
+
+/* Floating Buttons */
+.floating-buttons {
+    position: fixed;
+    right: 8px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 1000;
+}
+
+.floating-buttons a {
+    width: 38px;
+    height: 38px;
+    background: #ff9900;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+
+    .topper-banner {
+        height: 135px;
+    }
+
+    .banner-content h1 {
+        font-size: 32px;
+    }
+
+    .topper-container {
+        padding: 8px;
+    }
+
+    .topper-card h3 {
+        font-size: 12px;
+    }
+}
+
+@media(max-width: 480px) {
+
+    .banner-content h1 {
+        font-size: 27px;
+    }
+
+    .topper-card h3 {
+        font-size: 11px;
+    }
+
+    .topper-section {
+        padding: 8px 7px 30px;
+    }
+}
+body {
+        background: #fbf5f1;
+        font-family: Arial, sans-serif;
+    }
+
+    /* Page Banner */
+    .gallery-banner {
+        height: 155px;
+        background:
+            linear-gradient(rgba(0,0,0,.78), rgba(0,0,0,.78)),
+            url('{{ asset("images/school-banner.jpg") }}');
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+    }
+
+    .gallery-banner h1 {
+        font-size: 46px;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+    .gallery-banner p {
+        font-size: 13px;
+        margin: 0;
+    }
+
+    .gallery-banner a {
+        color: white;
+        text-decoration: none;
+    }
+
+    .gallery-banner span {
+        color: #3434ff;
+    }
+
+    /* Gallery Section */
+    .gallery-section {
+        max-width: 1150px;
+        margin: 8px auto 30px;
+        padding: 0 12px;
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+        align-items: start;
+    }
+
+    .gallery-item {
+        width: 100%;
+        overflow: hidden;
+        border-radius: 7px;
+        background: white;
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 210px;
+        object-fit: cover;
+        display: block;
+        transition: transform .4s ease;
+        cursor: pointer;
+    }
+
+    .gallery-item:hover img {
+        transform: scale(1.06);
+    }
+
+    .gallery-item.tall img {
+        height: 278px;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+        .gallery-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .gallery-banner h1 {
+            font-size: 34px;
+        }
+
+        .gallery-item img {
+            height: 190px;
+        }
+
+        .gallery-item.tall img {
+            height: 230px;
+        }
+    }
+
+    @media(max-width: 480px) {
+        .gallery-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px;
+        }
+
+        .gallery-item img {
+            height: 145px;
+        }
+
+        .gallery-item.tall img {
+            height: 190px;
+        }
+
+        .gallery-banner {
+            height: 130px;
+        }
+
+        .gallery-banner h1 {
+            font-size: 28px;
+        }
+    }
+
+    /* Image Preview */
+    .gallery-modal {
+        display: none;
+        position: fixed;
+        z-index: 9999;
+        inset: 0;
+        background: rgba(0,0,0,.9);
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .gallery-modal img {
+        max-width: 90%;
+        max-height: 85vh;
+        object-fit: contain;
+        border-radius: 8px;
+    }
+
+    .gallery-modal .close-btn {
+        position: absolute;
+        top: 20px;
+        right: 30px;
+        color: white;
+        font-size: 35px;
+        cursor: pointer;
+    }
+
+
+
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: #18243c;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 22px 15px;
+    color: white;
+    overflow-y: auto;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px;
+    margin-bottom: 30px;
+}
+
+.logo i {
+    color: #f59e0b;
+    margin-right: 8px;
+}
+
+.menu-title {
+    color: #8995a9;
+    font-size: 11px;
+    font-weight: bold;
+    margin: 22px 12px 12px;
+    letter-spacing: 1px;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 15px;
+    color: #cbd5e1;
+    text-decoration: none;
+    border-radius: 7px;
+    margin-bottom: 7px;
+    transition: 0.3s;
+}
+
+.sidebar a i {
+    width: 20px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #f59e0b;
+    color: white;
+}
+
+/* Main Content */
+
+.main-content {
+    margin-left: 260px;
+    min-height: 100vh;
+}
+
+/* Navbar */
+
+.navbar {
+    height: 75px;
+    background: white;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.navbar h4 {
+    font-size: 21px;
+    font-weight: bold;
+    color: #18243c;
+    margin: 0;
+}
+
+.admin-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #18243c;
+    font-weight: 600;
+}
+
+.admin-info i {
+    font-size: 28px;
+    color: #f59e0b;
+}
+
+/* Content */
+
+.content {
+    padding: 30px;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .sidebar {
+        width: 70px;
+        padding: 15px 7px;
+    }
+
+    .logo {
+        text-align: center;
+        font-size: 20px;
+        padding: 10px 0;
+    }
+
+    .logo span,
+    .menu-title,
+    .sidebar a span {
+        display: none;
+    }
+
+    .sidebar a {
+        justify-content: center;
+        padding: 14px 5px;
+    }
+
+    .main-content {
+        margin-left: 70px;
+    }
+
+    .navbar {
+        padding: 0 12px;
+    }
+
+    .content {
+        padding: 15px;
+    }
+}
+
+
+.banner {
+    background-image: url('/image/banner-img.webp');
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: -1;
+}
+
+.banner h5 {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.banner span{
+    color: #3434ff;
+}
+
+
+.school-contact-card {
+    background: #f4f4f4;
+    border: 1px solid #d6d6d6;
+    border-radius: 10px;
+    padding: 70px 20px 30px;
+    min-height: 300px;
+}
+
+.school-title {
+    color: #15594e;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.school-contact-card p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.school-contact-card p i {
+    color: #ff9900;
+    margin-right: 8px;
+}
+
+.school-contact-card p a {
+    color: #555;
+    text-decoration: none;
+}
+
+.contact-btn {
+    background: #ffc107;
+    color: #333;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #e5a900;
+    color: white;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 576px) {
+
+    .school-contact-card {
+        padding: 35px 15px;
+    }
+
+    .school-title {
+        font-size: 22px;
+    }
+
+    .school-contact-card p {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+}
